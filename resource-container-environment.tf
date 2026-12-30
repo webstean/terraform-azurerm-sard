@@ -298,6 +298,8 @@ resource "azurerm_monitor_diagnostic_setting" "containerappenv1" {
 }
 */
 
+## https://learn.microsoft.com/en-us/troubleshoot/azure/azure-kubernetes/storage/mountoptions-settings-azure-files
+
 resource "azurerm_container_app_environment_storage" "logs" {
   name                         = "logs"
   container_app_environment_id = azurerm_container_app_environment.this.id
